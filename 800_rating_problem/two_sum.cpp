@@ -2,22 +2,23 @@
 using namespace std;
 
 int main() {
-    int n;
+    int n, target;
     cin>>n;
+    cin>>target;
     int arr[n];
     for (int i = 0; i < n; i++)
     {
         cin>>arr[i];
     }
-    int maxvalue=arr[0];
     for (int i = 0; i < n; i++)
     {
-        if (arr[i]>maxvalue)
+        if (arr[i]+arr[i+1]==target)
         {
-            maxvalue=arr[i];
+            cout<<i<<" "<<i+1;
         }
         
     }
-    cout<<maxvalue;
+    
+    
     return 0;
 }
