@@ -41,6 +41,7 @@ Pair findMaxMin(int arr[], int low, int high){
 
 int main() {
     int n;
+    cout<<"Enter Total number of array:";
     cin>>n;
     int arr[n];
     for (int i = 0; i < n; i++)
